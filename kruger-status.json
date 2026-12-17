@@ -2,10 +2,19 @@
   {
     "type": "road",
     "tag": "road",
+    "icon": "&#x1F7E1;",
+    "title": "S65 Road - Limited access",
+    "desc": "Community reports - 1 report. Source: krugerstatus.co.za",
+    "time": "2026-12-16T20:05:25.144Z",
+    "source": "Kruger Status"
+  },
+  {
+    "type": "road",
+    "tag": "road",
     "icon": "&#x1F7E2;",
-    "title": "Kruger Status - All areas operational",
-    "desc": "No reported closures or restrictions. Source: krugerstatus.co.za",
-    "time": "2026-12-16T18:42:26.069Z",
+    "title": "S100 Road - Open",
+    "desc": "Community reports - 1 report. Source: krugerstatus.co.za",
+    "time": "2026-12-16T20:04:47.529Z",
     "source": "Kruger Status"
   }
 ]
