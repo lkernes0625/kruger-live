@@ -4,8 +4,17 @@
     "tag": "road",
     "icon": "&#x1F6AB;",
     "title": "Crocodile Bridge Camp - Closed",
-    "desc": "Community reports - 3 reports. Source: krugerstatus.co.za",
-    "time": "2026-12-28T05:52:15.562Z",
+    "desc": "Community reports - 4 reports. Source: krugerstatus.co.za",
+    "time": "2026-12-28T10:11:37.890Z",
+    "source": "Kruger Status"
+  },
+  {
+    "type": "road",
+    "tag": "road",
+    "icon": "&#x1F3D5;",
+    "title": "Orpen Camp - Open",
+    "desc": "Community reports - 1 report. Source: krugerstatus.co.za",
+    "time": "2026-12-28T15:48:41.176Z",
     "source": "Kruger Status"
   },
   {
